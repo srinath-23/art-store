@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Divine Lines | Hand Drawn Art Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark: #1b1b1b;
+            --light: #f9f6f1;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: var(--light);
+            color: var(--dark);
+        }
+
+        header {
+            background: linear-gradient(to right, #1b1b1b, #3a2c1c);
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            letter-spacing: 2px;
+            color: var(--gold);
+        }
+
+        header p {
+            margin-top: 15px;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: #111;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            gap: 40px;
+        }
+
+        nav a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: #3a2c1c;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 360px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .card-body h3 {
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+
+        .price {
+            color: var(--gold);
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 18px;
+            background: var(--dark);
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--gold);
+            color: black;
+        }
+
+        .about {
+            background: #f1ede6;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        footer {
+            background: #111;
+            color: #ccc;
+            text-align: center;
+            padding: 30px 10px;
+        }
+
+        footer span {
+            color: var(--gold);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>DIVINE LINES</h1>
+    <p>Hand Drawn Sacred & Mythological Art</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Artworks</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section>
+    <h2 class="section-title">Featured Artworks</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="art1.png" alt="Balaji Hand Drawn Art">
+            <div class="card-body">
+                <h3>Lord Balaji</h3>
+                <p class="price">₹4,999</p>
+                <a href="#" class="btn">Add to Cart</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="art2.png" alt="Shiva Silhouette Art">
+            <div class="card-body">
+                <h3>Mahadev in Meditation</h3>
+                <p class="price">₹3,499</p>
+                <a href="#" class="btn">Add to Cart</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="art3.png" alt="Lord Rama Art">
+            <div class="card-body">
+                <h3>Lord Rama – The Archer</h3>
+                <p class="price">₹5,499</p>
+                <a href="#" class="btn">Add to Cart</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="about">
+    <h2 class="section-title">About the Artist</h2>
+    <p>
+        Every artwork here is hand drawn with devotion, patience, and spiritual intent.
+        These pieces are inspired by Indian mythology and sacred symbolism,
+        created to bring peace, strength, and divine presence into your space.
+    </p>
+</section>
+
+<footer>
+    © 2026 <span>Divine Lines</span> • Hand Drawn Art Store
+</footer>
+
+</body>
+</html>
